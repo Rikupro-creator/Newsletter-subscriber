@@ -1,0 +1,238 @@
+store_url,subscription_status,detection_method,details,form_found
+https://realisationpar.com,failed,none,"Message: timeout: Timed out receiving message from renderer: 57.825
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55cc84c9b2ca <unknown>
+#1 0x55cc84742550 <unknown>
+#2 0x55cc8472a6dc <unknown>
+#3 0x55cc8472a3e5 <unknown>
+#4 0x55cc84728245 <unknown>
+#5 0x55cc84728b9f <unknown>
+#6 0x55cc84737643 <unknown>
+#7 0x55cc84750a9e <unknown>
+#8 0x55cc847572bb <unknown>
+#9 0x55cc847292e0 <unknown>
+#10 0x55cc847507f8 <unknown>
+#11 0x55cc847dfd43 <unknown>
+#12 0x55cc847b9993 <unknown>
+#13 0x55cc84785d6b <unknown>
+#14 0x55cc84787141 <unknown>
+#15 0x55cc84c602ab <unknown>
+#16 0x55cc84c640b9 <unknown>
+#17 0x55cc84c47139 <unknown>
+#18 0x55cc84c64c68 <unknown>
+#19 0x55cc84c2b60f <unknown>
+#20 0x55cc84c891f8 <unknown>
+#21 0x55cc84c893d6 <unknown>
+#22 0x55cc84c9a5e6 <unknown>
+#23 0x7f6d2655f609 start_thread
+",False
+https://evisu.com,success,form_submission,Successfully submitted newsletter form,True
+https://blackstoneproducts.com,failed,none,"Message: timeout: Timed out receiving message from renderer: 59.242
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55cc84c9b2ca <unknown>
+#1 0x55cc84742550 <unknown>
+#2 0x55cc8472a6dc <unknown>
+#3 0x55cc8472a3e5 <unknown>
+#4 0x55cc84728245 <unknown>
+#5 0x55cc84728b9f <unknown>
+#6 0x55cc84737643 <unknown>
+#7 0x55cc84750a9e <unknown>
+#8 0x55cc847572bb <unknown>
+#9 0x55cc847292e0 <unknown>
+#10 0x55cc847507f8 <unknown>
+#11 0x55cc847dfd43 <unknown>
+#12 0x55cc847b9993 <unknown>
+#13 0x55cc84785d6b <unknown>
+#14 0x55cc84787141 <unknown>
+#15 0x55cc84c602ab <unknown>
+#16 0x55cc84c640b9 <unknown>
+#17 0x55cc84c47139 <unknown>
+#18 0x55cc84c64c68 <unknown>
+#19 0x55cc84c2b60f <unknown>
+#20 0x55cc84c891f8 <unknown>
+#21 0x55cc84c893d6 <unknown>
+#22 0x55cc84c9a5e6 <unknown>
+#23 0x7f6d2655f609 start_thread
+",False
+https://narscosmetics.com,failed,none,"Message: timeout: Timed out receiving message from renderer: 58.396
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55cc84c9b2ca <unknown>
+#1 0x55cc84742550 <unknown>
+#2 0x55cc8472a6dc <unknown>
+#3 0x55cc8472a3e5 <unknown>
+#4 0x55cc84728245 <unknown>
+#5 0x55cc84728b9f <unknown>
+#6 0x55cc84737643 <unknown>
+#7 0x55cc84750a9e <unknown>
+#8 0x55cc847572bb <unknown>
+#9 0x55cc847292e0 <unknown>
+#10 0x55cc847507f8 <unknown>
+#11 0x55cc847dfd43 <unknown>
+#12 0x55cc847b9993 <unknown>
+#13 0x55cc84785d6b <unknown>
+#14 0x55cc84787141 <unknown>
+#15 0x55cc84c602ab <unknown>
+#16 0x55cc84c640b9 <unknown>
+#17 0x55cc84c47139 <unknown>
+#18 0x55cc84c64c68 <unknown>
+#19 0x55cc84c2b60f <unknown>
+#20 0x55cc84c891f8 <unknown>
+#21 0x55cc84c893d6 <unknown>
+#22 0x55cc84c9a5e6 <unknown>
+#23 0x7f6d2655f609 start_thread
+",False
+https://thirdlove.com,failed,none,"Message: timeout: Timed out receiving message from renderer: 57.077
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55cc84c9b2ca <unknown>
+#1 0x55cc84742550 <unknown>
+#2 0x55cc8472a6dc <unknown>
+#3 0x55cc8472a3e5 <unknown>
+#4 0x55cc84728245 <unknown>
+#5 0x55cc84728b9f <unknown>
+#6 0x55cc84737643 <unknown>
+#7 0x55cc84750a9e <unknown>
+#8 0x55cc847572bb <unknown>
+#9 0x55cc847292e0 <unknown>
+#10 0x55cc847507f8 <unknown>
+#11 0x55cc847dfd43 <unknown>
+#12 0x55cc847b9993 <unknown>
+#13 0x55cc84785d6b <unknown>
+#14 0x55cc84787141 <unknown>
+#15 0x55cc84c602ab <unknown>
+#16 0x55cc84c640b9 <unknown>
+#17 0x55cc84c47139 <unknown>
+#18 0x55cc84c64c68 <unknown>
+#19 0x55cc84c2b60f <unknown>
+#20 0x55cc84c891f8 <unknown>
+#21 0x55cc84c893d6 <unknown>
+#22 0x55cc84c9a5e6 <unknown>
+#23 0x7f6d2655f609 start_thread
+",False
+https://luluandgeorgia.com,failed,none,"Message: timeout: Timed out receiving message from renderer: 44.243
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55cc84c9b2ca <unknown>
+#1 0x55cc84742550 <unknown>
+#2 0x55cc8472a6dc <unknown>
+#3 0x55cc8472a3e5 <unknown>
+#4 0x55cc84728245 <unknown>
+#5 0x55cc84728b9f <unknown>
+#6 0x55cc84737643 <unknown>
+#7 0x55cc84750a9e <unknown>
+#8 0x55cc847572bb <unknown>
+#9 0x55cc847292e0 <unknown>
+#10 0x55cc847507f8 <unknown>
+#11 0x55cc847dfd43 <unknown>
+#12 0x55cc847b9993 <unknown>
+#13 0x55cc84785d6b <unknown>
+#14 0x55cc84787141 <unknown>
+#15 0x55cc84c602ab <unknown>
+#16 0x55cc84c640b9 <unknown>
+#17 0x55cc84c47139 <unknown>
+#18 0x55cc84c64c68 <unknown>
+#19 0x55cc84c2b60f <unknown>
+#20 0x55cc84c891f8 <unknown>
+#21 0x55cc84c893d6 <unknown>
+#22 0x55cc84c9a5e6 <unknown>
+#23 0x7f6d2655f609 start_thread
+",False
+https://shop.startrek.com,failed,none,"Message: timeout: Timed out receiving message from renderer: 53.736
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55cc84c9b2ca <unknown>
+#1 0x55cc84742550 <unknown>
+#2 0x55cc8472a6dc <unknown>
+#3 0x55cc8472a3e5 <unknown>
+#4 0x55cc84728245 <unknown>
+#5 0x55cc84728b9f <unknown>
+#6 0x55cc84737643 <unknown>
+#7 0x55cc84750a9e <unknown>
+#8 0x55cc847572bb <unknown>
+#9 0x55cc847292e0 <unknown>
+#10 0x55cc847507f8 <unknown>
+#11 0x55cc847dfd43 <unknown>
+#12 0x55cc847b9993 <unknown>
+#13 0x55cc84785d6b <unknown>
+#14 0x55cc84787141 <unknown>
+#15 0x55cc84c602ab <unknown>
+#16 0x55cc84c640b9 <unknown>
+#17 0x55cc84c47139 <unknown>
+#18 0x55cc84c64c68 <unknown>
+#19 0x55cc84c2b60f <unknown>
+#20 0x55cc84c891f8 <unknown>
+#21 0x55cc84c893d6 <unknown>
+#22 0x55cc84c9a5e6 <unknown>
+#23 0x7f6d2655f609 start_thread
+",False
+https://farmasoler.com,success,form_submission,Successfully submitted newsletter form,True
+https://olukai.com,failed,none,"Message: timeout: Timed out receiving message from renderer: 58.410
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55cc84c9b2ca <unknown>
+#1 0x55cc84742550 <unknown>
+#2 0x55cc8472a6dc <unknown>
+#3 0x55cc8472a3e5 <unknown>
+#4 0x55cc84728245 <unknown>
+#5 0x55cc84728b9f <unknown>
+#6 0x55cc84737643 <unknown>
+#7 0x55cc84750a9e <unknown>
+#8 0x55cc847572bb <unknown>
+#9 0x55cc847292e0 <unknown>
+#10 0x55cc847507f8 <unknown>
+#11 0x55cc847dfd43 <unknown>
+#12 0x55cc847b9993 <unknown>
+#13 0x55cc84785d6b <unknown>
+#14 0x55cc84787141 <unknown>
+#15 0x55cc84c602ab <unknown>
+#16 0x55cc84c640b9 <unknown>
+#17 0x55cc84c47139 <unknown>
+#18 0x55cc84c64c68 <unknown>
+#19 0x55cc84c2b60f <unknown>
+#20 0x55cc84c891f8 <unknown>
+#21 0x55cc84c893d6 <unknown>
+#22 0x55cc84c9a5e6 <unknown>
+#23 0x7f6d2655f609 start_thread
+",False
+https://novarhinestones.com,failed,none,"Message: timeout: Timed out receiving message from renderer: 35.831
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55cc84c9b2ca <unknown>
+#1 0x55cc84742550 <unknown>
+#2 0x55cc8472a6dc <unknown>
+#3 0x55cc8472a3e5 <unknown>
+#4 0x55cc84728245 <unknown>
+#5 0x55cc84728b9f <unknown>
+#6 0x55cc84737643 <unknown>
+#7 0x55cc84750a9e <unknown>
+#8 0x55cc847572bb <unknown>
+#9 0x55cc847292e0 <unknown>
+#10 0x55cc847507f8 <unknown>
+#11 0x55cc847dfd43 <unknown>
+#12 0x55cc847b9993 <unknown>
+#13 0x55cc84785d6b <unknown>
+#14 0x55cc84787141 <unknown>
+#15 0x55cc84c602ab <unknown>
+#16 0x55cc84c640b9 <unknown>
+#17 0x55cc84c47139 <unknown>
+#18 0x55cc84c64c68 <unknown>
+#19 0x55cc84c2b60f <unknown>
+#20 0x55cc84c891f8 <unknown>
+#21 0x55cc84c893d6 <unknown>
+#22 0x55cc84c9a5e6 <unknown>
+#23 0x7f6d2655f609 start_thread
+",False
+
+
+SUMMARY
+Total websites processed,10
+Successful subscriptions,2
+Failed subscriptions,8
+Forms found,2
+Success rate,20.00%
+
+Detection Methods (for successful subscriptions)
+form_submission,2

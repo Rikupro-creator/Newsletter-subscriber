@@ -1,0 +1,12 @@
+{
+    "test_email": "ndjxf@comfythings.com",
+    "first_name": "Bob",
+    "last_name": "Ajo",
+    "phone": "5555555555",
+    "limit":10,
+    "input_csv": "C:/Users/USER/Downloads/9 List.csv",
+    "output_csv": "subscription_results.csv",
+    "url_column": "store_url",
+    "headless": false,
+    "timeout":60
+}

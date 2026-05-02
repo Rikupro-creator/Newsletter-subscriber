@@ -1,0 +1,21 @@
+store_url,subscription_status,detection_method,details,form_found
+https://busterstoreuk.com,failed,none,No newsletter form found,False
+https://newlifebahamas.com,success,form_submission,Successfully submitted newsletter form,True
+https://tabethastouch.co.uk,success,form_submission,Successfully submitted newsletter form,True
+https://klarifyme.de,success,form_submission,Successfully submitted newsletter form,True
+https://healingmagick.cl,success,form_submission,Successfully submitted newsletter form,True
+https://itlhealth.com,success,form_submission,Successfully submitted newsletter form,True
+https://mayhemhobbiesperth.com.au,success,form_submission,Successfully submitted newsletter form,True
+https://arntsonmarine.com,success,form_submission,Successfully submitted newsletter form,True
+https://liquivinyl.com,success,form_submission,Successfully submitted newsletter form,True
+https://glider-sports.com,success,form_submission,Successfully submitted newsletter form,True
+
+SUMMARY
+Total websites processed,10
+Successful subscriptions,9
+Failed subscriptions,1
+Forms found,9
+Success rate,90.00%
+
+Detection Methods (successful subscriptions)
+form_submission,9
